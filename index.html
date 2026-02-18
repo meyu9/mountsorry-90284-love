@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>20th Monthsarry</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="phone">
+
+  <div class="scanlines"></div>
+
+  <!-- HOME -->
+  <div id="menu" class="screen arcade-frame">
+    <div class="corner heart1"></div>
+    <div class="corner heart2"></div>
+
+    <h1>HAPPY 20th MONTHSARRY</h1>
+    <p class="subtext">A Love Quest</p>
+
+    <div class="press-start" onclick="startGame()">
+      <span>▶ PRESS START</span>
+    </div>
+  </div>
+
+  <div id="levelContainer"></div>
+
+  <!-- LEVEL SELECT -->
+  <div id="levelPopup" class="popup arcade-frame">
+    <h2>Select Level</h2>
+    <div class="levels" id="levelButtons"></div>
+  </div>
+
+  <!-- WIN SCREEN -->
+  <div id="winPopup" class="popup arcade-frame">
+    <img src="heart.png" id="giantHeart" class="giant-heart"/>
+    <canvas id="confettiCanvas"></canvas>
+    <div id="floatingHearts"></div>
+
+    <div id="finalPhotoArea">
+  <video class="final-photo" autoplay loop muted playsinline>
+    <source src="finalvid.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <h2>You're always be my Mahalan, Forever💜</h2>
+
+  <div class="btn-wrapper" onclick="restartGame()">
+    <img src="heartbutton.png" class="img-btn">
+    <span class="btn-text">RESTART</span>
+  </div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
